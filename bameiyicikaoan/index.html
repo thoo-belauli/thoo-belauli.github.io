@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>红锚大本营网站_航海主题文化社区_船模与港城生活方式</title>
+<meta name="description" content="红锚大本营网站是专注航海文化、船模制作与港城生活的中文社区，提供航程手记、船模工坊、海岸活动与装备测评。">
+<meta name="keywords" content="红锚大本营网站,航海文化,船模制作,港城生活,航程手记">
+<meta name="author" content="红锚大本营网站">
+<meta name="theme-color" content="#123c53">
+<link rel="canonical" href="https://www.hongmaodabenying.example/">
+<meta property="og:title" content="红锚大本营网站_航海主题文化社区_船模与港城生活方式">
+<meta property="og:description" content="红锚大本营网站是专注航海文化、船模制作与港城生活的中文社区，提供航程手记、船模工坊、海岸活动与装备测评。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "红锚大本营网站",
+  "url": "https://www.hongmaodabenying.example/",
+  "description": "红锚大本营网站是专注航海文化、船模制作与港城生活的中文社区，提供航程手记、船模工坊、海岸活动与装备测评。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "红锚大本营网站",
+    "logo": "https://images.unsplash.com/photo-1516117172878-fd2c41f4a759?auto=format&fit=crop&w=200&q=60"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.hongmaodabenying.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --red:#c0392b;
+  --red-deep:#9b2c20;
+  --navy:#123c53;
+  --navy-soft:#1c5473;
+  --sand:#eef2f4;
+  --ink:#1d2b33;
+  --muted:#5a6c75;
+  --line:#d4dde2;
+  --white:#ffffff;
+  --shadow:0 10px 30px rgba(18,60,83,.12);
+  --radius:14px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--sand);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--navy-soft);text-decoration:none}
+a:hover{color:var(--red)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #f0a500;outline-offset:2px}
+.wrap{width:92%;max-width:var(--maxw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:99;background:var(--white);padding:.6rem 1rem;border-radius:8px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;letter-spacing:.5px;color:var(--navy);font-size:1.15rem;white-space:nowrap}
+.logo .mark{width:2rem;height:2rem;flex:0 0 auto}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45rem .75rem;border-radius:999px;font-size:.95rem;color:var(--ink);
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--navy);color:#fff}
+.burger{
+  display:none;margin-left:auto;background:var(--navy);color:#fff;border:0;
+  width:2.7rem;height:2.5rem;border-radius:10px;font-size:1.2rem;cursor:pointer;
+}
+@media (max-width:820px){
+  .burger{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem .8rem 1rem;box-shadow:var(--shadow);
+    display:none;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{padding:.7rem .9rem;border-radius:10px}
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#123c53 0%,#1c5473 55%,#2b6e8f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(192,57,43,.45),transparent 55%);
+  pointer-events:none;
+}
+.hero .inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;padding:4rem 0 4.5rem}
+.hero h1{font-size:clamp(1.8rem,4.2vw,3rem);line-height:1.25;margin:0 0 1rem}
+.hero h1 em{font-style:normal;color:#ffd9d3}
+.hero p.lead{font-size:1.05rem;color:#dceaf1;margin:0 0 1.6rem;max-width:34rem}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:999px;font-weight:700;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease,color .18s ease;
+}
+.btn-primary{background:var(--red);color:#fff}
+.btn-primary:hover{background:#e04a39;color:#fff;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff;background:transparent}
+.btn-ghost:hover{background:#fff;color:var(--navy);transform:translateY(-2px)}
+.hero figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.hero figcaption{font-size:.8rem;color:#c9dde6;padding:.5rem .2rem 0}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffd9d3}
+.hero-stats div span{font-size:.82rem;color:#c3d9e3}
+@media (max-width:820px){
+  .hero .inner{grid-template-columns:1fr;padding:2.6rem 0 3rem}
+}
+
+/* section common */
+section{padding:3.4rem 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:46rem;margin-bottom:1.9rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 .5rem;color:var(--navy)}
+.sec-head h2 span{color:var(--red)}
+.sec-head p{margin:0;color:var(--muted)}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--red);font-weight:800;margin-bottom:.4rem}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.about-grid figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-text p{color:var(--muted;margin:.7rem 0}
+.about-text p{color:var(--muted);margin:.7rem 0}
+.about-text strong{color:var(--ink)}
+.about-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.about-list li{padding-left:1.6rem;position:relative;color:var(--muted)}
+.about-list li::before{content:"⚓";position:absolute;left:0;color:var(--red)}
+@media (max-width:820px){.about-grid{grid-template-columns:1fr}}
+
+/* filter + cards */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.search{
+  flex:1 1 16rem;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;
+}
+section:nth-of-type(even) .search{background:var(--sand)}
+.search input{border:0;background:transparent;flex:1;padding:.5rem 0;font-size:.95rem;color:var(--ink)}
+.search input:focus{outline:none}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--navy);
+  padding:.35rem .95rem;border-radius:999px;font-size:.85rem;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--red);color:var(--red)}
+.chip.active{background:var(--navy);border-color:var(--navy);color:#fff}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+section:nth-of-type(even) .card{background:var(--sand)}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfd2db}
+.card figure{margin:0;aspect-ratio:16/10;overflow:hidden;background:#cfe0e8}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover figure img{transform:scale(1.05)}
+.card .body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{font-size:.72rem;font-weight:800;letter-spacing:.08em;color:var(--red);text-transform:uppercase}
+.card h3{margin:0;font-size:1.08rem;line-height:1.45;color:var(--navy)}
+.card p{margin:0;color:var(--muted);font-size:.92rem}
+.card .meta{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--muted)}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);
+  background:#fff;color:var(--muted);border-radius:999px;padding:.25rem .65rem;
+  font-size:.8rem;cursor:pointer;transition:all .16s ease;
+}
+.act:hover{border-color:var(--red);color:var(--red)}
+.act.liked{background:#fdecea;border-color:var(--red);color:var(--red);font-weight:700}
+.act.saved{background:#e8f1f6;border-color:var(--navy);color:var(--navy);font-weight:700}
+.meta .copy{margin-left:auto}
+.hint{font-size:.85rem;color:var(--red);min-height:1.2em}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  background:#fff;border-left:4px solid var(--red);border-radius:10px;
+  padding:.95rem 1.1rem;box-shadow:0 4px 14px rgba(18,60,83,.06);
+}
+section:nth-of-type(even) .timeline li{background:var(--sand)}
+.timeline time{display:block;font-size:.8rem;color:var(--red);font-weight:800;letter-spacing:.06em}
+.timeline h3{margin:.2rem 0 .3rem;font-size:1.02rem;color:var(--navy)}
+.timeline p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* faq */
+.faq{display:grid;gap:.75rem;max-width:56rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .4rem;
+  transition:border-color .18s ease;
+}
+section:nth-of-type(even) details{background:var(--sand)}
+details[open]{border-color:var(--red)}
+summary{
+  cursor:pointer;padding:.85rem .9rem;font-weight:700;color:var(--navy);
+  list-style:none;display:flex;align-items:center;gap:.6rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"＋";color:var(--red);font-weight:800}
+details[open] summary::before{content:"－"}
+details .ans{padding:0 .95rem 1rem 2rem;color:var(--muted);font-size:.94rem}
+
+/* join / form */
+.join-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
+.join-box{background:var(--navy);color:#e8f1f6;border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.join-box h3{margin:0 0 .6rem;color:#fff;font-size:1.25rem}
+.join-box p{margin:0 0 1rem;color:#c9dde6;font-size:.94rem}
+.field{display:grid;gap:.4rem;margin-bottom:.9rem}
+.field label{font-size:.85rem;color:#dceaf1;font-weight:600}
+.field input,.field select{
+  width:100%;padding:.65rem .8rem;border-radius:10px;border:1px solid rgba(255,255,255,.25);
+  background:rgba(255,255,255,.1);color:#fff;font-size:.95rem;
+}
+.field input::placeholder{color:#a9c4d1}
+.form-note{font-size:.82rem;color:#a9c4d1;margin:0}
+.join-list{display:grid;gap:.7rem;list-style:none;padding:0;margin:0}
+.join-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem}
+.join-list h4{margin:0 0 .2rem;font-size:1rem;color:var(--navy)}
+.join-list p{margin:0;font-size:.9rem;color:var(--muted)}
+@media (max-width:820px){.join-grid{grid-template-columns:1fr}}
+
+/* footer */
+footer.site{background:#0d2b3b;color:#b9d1dc;padding:2.6rem 0 1.4rem}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem}
+.foot-grid a{color:#b9d1dc}
+.foot-grid a:hover{color:#ffd9d3}
+.copyline{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+/* toast & to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--navy);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow);z-index:99;transition:transform .3s ease;
+}
+.toast.show{transform:translate(-50%,0)}
+.totop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--red);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{transform:translateY(-3px);background:#e04a39}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="红锚大本营网站 首页">
+      <svg class="mark" viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="10" r="5" fill="#c0392b"/>
+        <path d="M24 15v26" stroke="#123c53" stroke-width="4" stroke-linecap="round"/>
+        <path d="M10 22c0 9 6 15 14 17 8-2 14-8 14-17" fill="none" stroke="#c0392b" stroke-width="4" stroke-linecap="round"/>
+        <path d="M8 22h8M32 22h8" stroke="#123c53" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+      <span>红锚大本营网站</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="展开导航菜单">☰</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">营地介绍</a></li>
+        <li><a href="#works">航程手记</a></li>
+        <li><a href="#stories">船模工坊</a></li>
+        <li><a href="#news">海港动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入营地</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap inner">
+    <div>
+      <span class="eyebrow" style="color:#ffd9d3">Hongmao Basecamp</span>
+      <h1>把每一次靠岸，<em>记进红锚大本营网站</em></h1>
+      <p class="lead">红锚大本营网站是一个以航海文化为底色的中文社区。我们记录航程手记、拆解船模工艺、梳理海岸线生活方式，也把港口城市的风物与装备经验留给后来的人。</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="#works">浏览航程手记</a>
+        <a class="btn btn-ghost" href="#join">加入红锚营地</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>186</strong><span>篇航程手记</span></div>
+        <div><strong>42</strong><span>款船模工坊案例</span></div>
+        <div><strong>19</strong><span>座港城实地探访</span></div>
+      </div>
+    </div>
+    <figure>
+      <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=70" alt="红锚大本营网站成员在黄昏时分驶入港湾的帆船，海面映出暖色天光" loading="lazy" width="900" height="600">
+      <figcaption>黄昏靠港：红锚大本营网站年度航程手记封面场景。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">About Basecamp</span>
+      <h2>红锚大本营网站<span>在做什么</span></h2>
+      <p>我们相信航海文化不该只停在博物馆的玻璃柜里，它应该出现在船模工作台的灯光下、港城清晨的码头边，以及普通人周末的一次出海计划里。</p>
+    </div>
+    <div class="about-grid">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1516117172878-fd2c41f4a759?auto=format&fit=crop&w=900&q=70" alt="船模工作台上摆放着木质船体、铜质锚件与细砂纸，体现红锚大本营网站的船模工坊日常" loading="lazy" width="900" height="600">
+        <figcaption>营地工坊一角：木质船体、铜锚件与打磨工具。</figcaption>
+      </figure>
+      <div class="about-text">
+        <p><strong>红锚大本营网站</strong>成立于一次冬季的码头聚会。几位热爱帆船、船模与港口史的朋友，把各自的手记、照片和失败经验汇总成一份共享文档，后来慢慢长成了今天的社区。</p>
+        <p>我们不做泛泛的旅游攻略，也不把航海写成遥不可及的冒险。这里的每一篇文章都尽量给出可核对的信息：航线季节、潮汐窗口、器材型号、船模比例，以及当下真实的体感。</p>
+        <ul class="about-list">
+          <li>航程手记：以站为单位记录真实夜航、跨湾与沿岸短途。</li>
+          <li>船模工坊：从图纸解读、比例换算到涂装与静置测试。</li>
+          <li>港城生活：老码头、造船厂旧址、灯塔线与非主流海岸线。</li>
+          <li>装备笔记：入门帆装、防水层、甲板收纳与安全配件。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="works">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Voyage Notes</span>
+      <h2>航程手记：<span>可检索的靠岸记录</span></h2>
+      <p>用标签与关键词筛选你关心的内容，点赞、收藏与复制链接都会即时生效。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search">
+        <span aria-hidden="true">🔍</span>
+        <label class="skip" for="q">搜索航程手记</label>
+        <input id="q" type="search" placeholder="搜索航线、船型或港城关键词…">
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="按主题筛选">
+        <button class="chip active" data-tag="all" type="button">全部</button>
+        <button class="chip" data-tag="夜航" type="button">夜航</button>
+        <button class="chip" data-tag="沿岸" type="button">沿岸</button>
+        <button class="chip" data-tag="船模" type="button">船模</button>
+        <button class="chip" data-tag="装备" type="button">装备</button>
+      </div>
+    </div>
+    <p class="hint" id="hint" aria-live="polite"></p>
+
+    <div class="cards" id="cards">
+      <article class="card" data-tag="夜航" data-title="夜航灯塔线 潮汐窗口 帆船">
+        <figure><img src="https://images.unsplash.com/photo-1499426602-ac4567a6c1dc?auto=format&fit=crop&w=800&q=70" alt="夜间灯塔光束扫过海面，红锚大本营网站夜航手记的实拍画面" loading="lazy" width="800" height="500"></figure>
+        <div class="body">
+          <span class="tag">夜航</span>
+          <h3>灯塔线夜航：三小时潮汐窗口的完整记录</h3>
+          <p>秋季低潮后两小时出发，避开养殖区，沿旧航道回到北堤。文中附风向、能见度与船员分工。</p>
+          <div class="meta">
+            <button class="act like" type="button" data-count="37">♥ <span>37</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-link="#works">复制</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="沿岸" data-title="沿岸小港 港湾 渔村">
+        <figure><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" alt="晴天的海岸线与近岸小港，体现红锚大本营网站沿岸手记的港城风貌" loading="lazy" width="800" height="500"></figure>
+        <div class="body">
+          <span class="tag">沿岸</span>
+          <h3>沿岸小港清单：适合周末快靠的四座渔村码头</h3>
+          <p>把补给、餐饮与系泊位放在同一张表里比较，帮助新手判断哪座码头值得多停留一晚。</p>
+          <div class="meta">
+            <button class="act like" type="button" data-count="52">♥ <span>52</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-link="#works">复制</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="船模" data-title="船模 比例 木船">
+        <figure><img src="https://images.unsplash.com/photo-1544552866-d3ed42536cfd?auto=format&fit=crop&w=800&q=70" alt="木制船模船体在夹具上晾干，展示红锚大本营网站工坊的船模制作过程" loading="lazy" width="800" height="500"></figure>
+        <div class="body">
+          <span class="tag">船模</span>
+          <h3>比例换算入门：从图纸到 1:72 木船的分步手法</h3>
+          <p>把原始图纸缩放到台面可操作的尺寸，重点讲龙骨拼接与船皮贴合的误差控制。</p>
+          <div class="meta">
+            <button class="act like" type="button" data-count="64">♥ <span>64</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-link="#works">复制</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="装备" data-title="装备 防水层 甲板收纳">
+        <figure><img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=800&q=70" alt="甲板上的防水包与绳索收纳件，红锚大本营网站装备笔记中的实拍" loading="lazy" width="800" height="500"></figure>
+        <div class="body">
+          <span class="tag">装备</span>
+          <h3>甲板收纳实测：防水层与绳索管理的三套方案</h3>
+          <p>在雨天与风浪里对比三套收纳方案，记录取用速度、进水点位置和复位难度。</p>
+          <div class="meta">
+            <button class="act like" type="button" data-count="29">♥ <span>29</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-link="#works">复制</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="夜航" data-title="夜航 雾天 瞭望">
+        <figure><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=70" alt="薄雾笼罩的海面与远处船影，对应红锚大本营网站的雾天瞭望手记" loading="lazy" width="800" height="500"></figure>
+        <div class="body">
+          <span class="tag">夜航</span>
+          <h3>雾天瞭望：视野只剩两百米时该听什么</h3>
+          <p>把声号、浮标敲击与潮汐节奏编成一套可记忆的听辨顺序，写给第一次雾航的读者。</p>
+          <div class="meta">
+            <button class="act like" type="button" data-count="41">♥ <span>41</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-link="#works">复制</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="沿岸" data-title="沿岸 灯塔 造船厂旧址">
+        <figure><img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=70" alt="岸边灯塔与旧造船厂结构，红锚大本营网站的港城实地探访记录" loading="lazy" width="800" height="500"></figure>
+        <div class="body">
+          <span class="tag">沿岸</span>
+          <h3>旧造船厂与灯塔线：一条被忽略的港口步道</h3>
+          <p>用步行速度观察港城结构，读懂船台、滑道与灯标之间的距离，它们如何决定今天的岸线。</p>
+          <div class="meta">
+            <button class="act like" type="button" data-count="33">♥ <span>33</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-link="#works">复制</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="stories">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Model Workshop</span>
+      <h2>船模工坊：<span>从材料到静置测试</span></h2>
+      <p>船模是红锚大本营网站最安静的一块内容。它不追求速度，只关心尺寸、力道和时间。</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <figure><img src="https://images.unsplash.com/photo-1520420097861-e4959843b682?auto=format&fit=crop&w=800&q=70" alt="木工台上排列的船模龙骨与肋骨部件，红锚大本营网站工坊材料准备环节" loading="lazy" width="800" height="500"></figure>
+        <div class="body">
+          <span class="tag">材料</span>
+          <h3>选木：三种常用船模木料的握钉与压缩对比</h3>
+          <p>从密度、纹理走向与吸湿后形变三个角度比较，给出新手最省心的第一批材料清单。</p>
+        </div>
+      </article>
+      <article class="card">
+        <figure><img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=800&q=70" alt="手持工具打磨木制船模边缘的细节，对应红锚大本营网站船模工坊的手工环节" loading="lazy" width="800" height="500"></figure>
+        <div class="body">
+          <span class="tag">工艺</span>
+          <h3>打磨纪律：为什么第 400 目比第 120 目更重要</h3>
+          <p>把打磨当成结构工作而非表面工作，讲清过渡段、圆角与接缝处最容易留下隐患的位置。</p>
+        </div>
+      </article>
+      <article class="card">
+        <figure><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="置于水面静置测试的船模，红锚大本营网站工坊中的配重与稳性验证" loading="lazy" width="800" height="500"></figure>
+        <div class="body">
+          <span class="tag">验证</span>
+          <h3>静置测试：配重、吃水线与轻微倾斜的回正</h3>
+          <p>在浅水箱里完成第一次稳性验证，记录配重位置变化对回正速度的影响，避免涂装后再返工。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Harbor Journal</span>
+      <h2>海港动态：<span>营地近期记录</span></h2>
+      <p>红锚大本营网站按季度整理港城与航海的现场见闻，以下为近期条目。</p>
+    </div>
+    <ul class="timeline">
+      <li>
+        <time datetime="2026-11-28">2026年11月28日</time>
+        <h3>冬季第一次沿岸联航完成</h3>
+        <p>四艘营地成员船只沿东岸完成往返，重点关注低温下的甲板打滑与手套操作灵活性，相关经验已整理进装备笔记。</p>
+      </li>
+      <li>
+        <time datetime="2026-11-14">2026年11月14日</time>
+        <h3>船模工坊开放日：二十七位新成员完成首条龙骨</h3>
+        <p>开放日以 1:96 小型船体为练习对象，平均用时四小时，多数人卡在肋骨定位环节，工坊已补充定位样板图解。</p>
+      </li>
+      <li>
+        <time datetime="2026-10-30">2026年10月30日</time>
+        <h3>旧造船厂步道完成第三次实地复核</h3>
+        <p>新增两处无障碍入口与三处休息点标注，沿岸手记同步更新，方便推车与长距离步行读者使用。</p>
+      </li>
+      <li>
+        <time datetime="2026-10-12">2026年10月12日</time>
+        <h3>夜航灯塔线手记修订：补充潮汐窗口表格</h3>
+        <p>整理近三年同期潮位数据，把出发时间从经验描述改为可对照的区间表，减少新手判断成本。</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>常见问答：<span>第一次来红锚大本营网站</span></h2>
+      <p>点击任意问题展开答案，内容会随季度更新。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>红锚大本营网站的内容适合完全零基础的人吗？</summary>
+        <div class="ans">适合。我们把内容分成航程手记、船模工坊、港城生活与装备笔记四条线，每篇都会标注所需经验等级。零基础读者可以从“装备”和“沿岸”栏目开始，先建立对码头与基础术语的熟悉感。</div>
+      </details>
+      <details>
+        <summary>手记里的航线信息可以直接照搬使用吗？</summary>
+        <div class="ans">我们尽量给出可核对的潮汐窗口、风况与补给点，但海况会随季节与年份变化。请把手记当作决策参考，出发前仍要核对当地最新通告与个人船只状态。</div>
+      </details>
+      <details>
+        <summary>船模工坊需要准备哪些工具才能入门？</summary>
+        <div class="ans">基础入门建议准备美工刀、细砂纸（含 400 目以上）、小夹具、木工胶与一把精度在毫米级的钢尺。工坊文章会在材料清单中注明替代工具，不必一次买齐。</div>
+      </details>
+      <details>
+        <summary>如何在红锚大本营网站投稿或被收录？</summary>
+        <div class="ans">页面底部提供加入营地入口，填写你的关注方向与是否愿意分享手记即可。编辑会在两周内回复，并给出是否需要补充照片、数据或时间线的建议。</div>
+      </details>
+      <details>
+        <summary>收藏和点赞的数据会保存吗？</summary>
+        <div class="ans">当前页面的点赞与收藏为浏览器本地状态，刷新后会重新开始计数。它们主要用于展示即时反馈，不代表长期统计结果。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="join">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Join Us</span>
+      <h2>加入营地：<span>带上你的手记与船模</span></h2>
+      <p>红锚大本营网站欢迎航海爱好者、船模制作者、港口观察者与岸线记录者。填写信息后即可获得季度合集与线下活动通知。</p>
+    </div>
+    <div class="join-grid">
+      <form class="join-box" id="joinForm" novalidate>
+        <h3>营地登记</h3>
+        <p>留下你的关注方向，我们会推送对应的手记与工坊开放日信息。</p>
+        <div class="field">
+          <label for="nick">称呼</label>
+          <input id="nick" name="nick" type="text" placeholder="例如：老李 / 帆索控" required>
+        </div>
+        <div class="field">
+          <label for="mail">邮箱</label>
+          <input id="mail" name="mail" type="email" placeholder="name@example.com" required>
+        </div>
+        <div class="field">
+          <label for="focus">关注方向</label>
+          <select id="focus" name="focus">
+            <option>航程手记</option>
+            <option>船模工坊</option>
+            <option>港城生活</option>
+            <option>装备笔记</option>
+          </select>
+        </div>
+        <button class="btn btn-primary" type="submit" style="width:100%">提交登记</button>
+        <p class="form-note" id="formNote" aria-live="polite">登记信息仅用于营地内容推送。</p>
+      </form>
+      <ul class="join-list">
+        <li>
+          <h4>航程手记计划</h4>
+          <p>每季度汇总成员的真实靠岸记录，按港口与季节整理成可检索的入口。</p>
+        </li>
+        <li>
+          <h4>船模工坊开放日</h4>
+          <p>每月一次线下练习，主题覆盖龙骨拼接、船皮贴合与静置测试。</p>
+        </li>
+        <li>
+          <h4>港城步道复核</h4>
+          <p>与沿岸读者一起复核步道与灯塔线信息，更新无障碍与补给点标注。</p>
+        </li>
+        <li>
+          <h4>装备笔记共建</h4>
+          <p>把长期使用中的损耗与改进整理成经验条目，避免只写开箱。</p>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top" style="color:#fff">
+          <svg class="mark" viewBox="0 0 48 48" aria-hidden="true">
+            <circle cx="24" cy="10" r="5" fill="#ff7b6b"/>
+            <path d="M24 15v26" stroke="#e8f1f6" stroke-width="4" stroke-linecap="round"/>
+            <path d="M10 22c0 9 6 15 14 17 8-2 14-8 14-17" fill="none" stroke="#ff7b6b" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+          <span>红锚大本营网站</span>
+        </a>
+        <p style="font-size:.9rem;margin:.7rem 0 0;max-width:22rem">红锚大本营网站 · 专注航海文化、船模制作与港城生活的中文社区，记录每一次值得保存的靠岸。</p>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#works">航程手记</a></li>
+          <li><a href="#stories">船模工坊</a></li>
+          <li><a href="#news">海港动态</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>营地信息</h3>
+        <ul>
+          <li><a href="#about">营地介绍</a></li>
+          <li><a href="#join">加入营地</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li>航海文化社区</li>
+          <li>船模制作教程</li>
+          <li>港城生活方式</li>
+          <li>航程手记分享</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyline">
+      <span>© 2026 红锚大本营网站 · 内容为社区记录，请以现场实际情况为准。</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="totop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=820){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent='☰';
+      }
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cards .card'));
+  var hint=document.getElementById('hint');
+  var q=document.getElementById('q');
+  var currentTag='all';
+
+  function applyFilter(){
+    var kw=(q.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var tagOk=(currentTag==='all')||(c.dataset.tag===currentTag);
+      var text=(c.dataset.title+' '+c.textContent).toLowerCase();
+      var kwOk=(kw==='')||text.indexOf(kw)!==-1;
+      var ok=tagOk&&kwOk;
+      c.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    if(kw!==''||currentTag!=='all'){
+      hint.textContent=shown>0?('已找到 '+shown+' 条相关手记'):'没有匹配的手记，试试其他关键词。';
+    }else{
+      hint.textContent='';
+    }
+  }
+  document.querySelectorAll('#chips .chip').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      document.querySelectorAll('#chips .chip').forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentTag=btn.dataset.tag;
+      applyFilter();
+    });
+  });
+  q.addEventListener('input',applyFilter);
+
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(span.textContent,10);
+      if(btn.classList.toggle('liked')){
+        span.textContent=n+1;
+        showToast('已点赞这条手记');
+      }else{
+        span.textContent=n;
+        showToast('已取消点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.toggle('saved')){
+        btn.textContent='★ 已收藏';
+        showToast('已加入收藏');
+      }else{
+        btn.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=location.origin+location.pathname+btn.dataset.link;
+      function done(){showToast('链接已复制到剪贴板');}
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done,function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  var joinForm=document.getElementById('joinForm');
+  var formNote=document.getElementById('formNote');
+  joinForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var nick=document.getElementById('nick').value.trim();
+    var mail=document.getElementById('mail').value.trim();
+    if(!nick){formNote.textContent='请填写称呼后再提交。';document.getElementById('nick').focus();return;}
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)){
+      formNote.textContent='请输入有效的邮箱地址。';document.getElementById('mail').focus();return;
+    }
+    formNote.textContent='登记成功，欢迎加入红锚大本营网站，'+nick+'。';
+    showToast('营地登记已提交');
+    joinForm.reset();
+  });
+
+  var totop=document.getElementById('totop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>380){totop.classList.add('show');}else{totop.classList.remove('show');}
+  },{passive:true});
+  totop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
